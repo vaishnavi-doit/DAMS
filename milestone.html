@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milestones</title>
+  <link rel="stylesheet" href="milestone.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>DAMS</h2>
+      <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Projects</a>
+        <a href="#">Reports</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="top-bar">
+        <input type="text" id="milestoneName" placeholder="Milestone name" />
+        <input type="number" id="scopeCount" placeholder="Total drawings (scope)" />
+        <button id="addMilestoneBtn">+ Add Milestone</button>
+      </div>
+
+      <div id="milestoneGrid" class="grid-container">
+        <!-- Milestone cards will appear here -->
+      </div>
+    </main>
+  </div>
+
+  <script src="milestone.js"></script>
+</body>
+</html>

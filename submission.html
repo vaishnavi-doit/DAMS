@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drawing Submission</title>
+  <link rel="stylesheet" href="submission.css" />
+</head>
+<body>
+  <!-- 🔷 Navigation Bar -->
+  <nav class="navbar">
+    <a href="milestone.html" class="nav-btn">← Back</a>
+    <div class="nav-links">
+      <a href="submissions.html" class="nav-link">Reports</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="#" class="nav-link">Actions</a>
+    </div>
+  </nav>
+
+  <div class="container glass">
+    <!-- 🔧 Station Management -->
+    <section class="card">
+      <h3>Stations Management</h3>
+      <div class="station-controls">
+        <input type="text" id="stationInput" placeholder="Enter station name" title="Station name" />
+        <button id="addStationBtn">+ Add Station</button>
+      </div>
+      <select id="stationSelectDropdown" class="station-dropdown" title="Select station">
+        <option disabled selected>Select station</option>
+      </select>
+      <p id="stationMessage" class="info-message"></p>
+    </section>
+
+    <!-- 📝 Submission Form -->
+    <section class="card">
+      <h3>New Submission</h3>
+      <form id="submissionForm">
+        <label for="firmSelect">Firm Name</label>
+        <select id="firmSelect" required title="Select firm">
+          <option disabled selected>Select firm</option>
+          <option value="SL">SL</option>
+          <option value="SRAPL">SRAPL</option>
+          <option value="PARAM">PARAM</option>
+        </select>
+
+        <label for="stationSelect">Station Name</label>
+        <select id="stationSelect" required title="Select station">
+          <option disabled selected>Select station</option>
+        </select>
+
+        <label for="drawingName">Drawing Name</label>
+        <input type="text" id="drawingName" required placeholder="Enter drawing name" title="Drawing name" />
+
+        <label for="submissionDate">Submission Date</label>
+        <input type="date" id="submissionDate" required title="Submission date" />
+
+        <label for="targetDate">Target Date</label>
+        <input type="date" id="targetDate" required title="Target date" />
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="submission.js"></script>
+</body>
+</html>
